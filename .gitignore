@@ -1,0 +1,32 @@
+# Python & PyInstaller
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+build/
+dist/
+_internal/
+*.exe
+
+# 真實環境設定與備份 (切勿提交！避免外洩內網 IP、MAC 與員工 Email)
+config.yaml
+app_settings.yaml
+scheduled_tasks.yaml
+*.yaml.bak
+*Backup*.yaml
+.env
+
+# 運行日誌與報表輸出
+*.log
+*.csv
+*.xlsx
+logs/
+reports/
+Alert_Logs/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

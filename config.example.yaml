@@ -1,0 +1,42 @@
+# ==============================================================================
+# NOC Network Monitor 節點資產清單範本 (config.example.yaml)
+# 使用方式：請複製此檔案為 config.yaml 並填入您的監控節點（config.yaml 已被 .gitignore 排除）
+# ==============================================================================
+
+1.1.1.1:
+  enabled: true
+  floor: "WAN"
+  group: "External-DNS"
+  name: "Cloudflare-DNS"
+
+192.0.2.1:
+  enabled: true
+  floor: "1F"
+  group: "Core-Network"
+  name: "CORE-FW-Active"
+
+192.0.2.2:
+  enabled: true
+  floor: "1F"
+  group: "Core-Network"
+  name: "CORE-FW-Passive"
+
+192.0.2.10:
+  enabled: true
+  floor: "2F"
+  group: "Access-Switch"
+  name: "2F-SW-01-4150"
+
+192.0.2.50:
+  enabled: true
+  floor: "3F"
+  group: "Campus-WiFi"
+  name: "3F-AP-01"
+  muted: false
+
+192.0.2.99:
+  enabled: false
+  floor: "Lab"
+  group: "Maintenance"
+  name: "Lab-Test-Server"
+  muted: true

@@ -1,0 +1,83 @@
+# ==============================================================================
+# NOC Network Monitor 系統與郵件範本設定 (app_settings.example.yaml)
+# 使用方式：請複製此檔案為 app_settings.yaml 並填入您的網卡與收件人設定
+# ==============================================================================
+
+alert_recipient: "noc-alert@example.com"
+alert_cc_email: "it-lead@example.com"
+alert_threshold: 3
+cc_email: ""
+cooldown_minutes: 30
+
+report_recipient: "it-helpdesk@example.com"
+report_cc_email: ""
+
+enable_beep: true
+enable_double_check: true
+log_path: "./logs"
+max_workers: 50
+ping_count: 4
+tracert_threshold: 120
+turbo_mode: true
+
+selected_nic_display: "Ethernet (192.0.2.21)"
+selected_nic_gateway: "192.0.2.254"
+selected_nic_index: 0
+selected_nic_ip: "192.0.2.21"
+selected_nic_mac: "00-00-5E-00-53-01"
+selected_nic_name: "Ethernet"
+tester_name: "NOC Operator"
+
+email_templates:
+  alert_subject: "[告警通知] 網路節點 {name} 連線異常中斷"
+  alert_body: |
+    系統偵測到以下網路節點持續回應異常，請相關維運人員撥空確認。
+
+    設備名稱 (Hostname): {name}
+    資產群組: {group}
+    樓層標籤: {floor}
+    發生時間: {time}
+    測試發送網卡: {nic_name}
+    系統負責人: {tester}
+
+    詳細診斷資訊 (包含 TraceRoute 與 DNS 解析結果) 請參閱本信件之 Log 附件。
+
+    ==================================================
+    此信件由 Enterprise NOC Network Monitor 自動發送。
+
+  recovery_subject: "[復原通知] 網路節點 {name} 已恢復正常連線"
+  recovery_body: |
+    先前發生連線中斷之網路節點，目前已恢復正常連線狀態。
+
+    設備名稱 (Hostname): {name}
+    資產群組: {group}
+    樓層標籤: {floor}
+    回應延遲: {latency} ms
+    恢復時間: {time}
+    測試發送網卡: {nic_name}
+    系統負責人: {tester}
+
+    ==================================================
+    此信件由 Enterprise NOC Network Monitor 自動發送。
+
+  report_subject: "[巡檢報告] 網路全廠區巡檢數據報告 ({time})"
+  report_body: |
+    網路全廠區巡檢作業已執行完畢，統計摘要如下：
+
+    測試負責人: {tester}
+    測試網卡: {nic_name}
+    執行時間: {time}
+
+    【全廠巡檢統計摘要】
+    --------------------------------------------------
+    * 巡檢目標總數: {total_count} 個
+    * PASS 測試成功數: {normal_count} 個
+    * 高延遲警告數: {warn_count} 個
+    * FAIL 測試失敗數: {offline_count} 個
+    --------------------------------------------------
+
+    逐項節點巡檢數據已導出並作為附件夾帶於此郵件中 (隱蔽 IP，僅保留 Hostname 資訊)。
+    請下載並開啟附件檔案查閱詳細數據與細節。
+
+    ==================================================
+    此信件由 Enterprise NOC Network Monitor 自動發送。
