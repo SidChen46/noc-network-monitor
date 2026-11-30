@@ -17,26 +17,17 @@
 
 ---
 
-## 🖼️ 系統介面預覽
+## 🖼️ 系統畫面截圖展示
 
-<p align="center">
-  <img src="docs/images/ui-preview-mockup.svg" alt="Enterprise NOC Network Monitor UI Preview" width="100%" />
-</p>
+> *以下為本系統於脫敏測試環境實機運行之畫面截圖（不含任何真實企業內網 IP 或設備資訊）：*
 
-> 💡 **實際截圖替換區**：若日後公開展示，可將脫敏後的實機截圖放至 `docs/images/`（例如 `dashboard.png`、`nodes_management.png`、`full_scan.png`），直接替換下方表格即可。
-
-<details>
-<summary>📸 點擊展開：實機脫敏截圖預留版位（4 大核心畫面）</summary>
-
-| 監控儀表板 | 節點與資產管理（快速即時編輯 & 搜尋） |
+| 監控儀表板 | 服務連線狀態 |
 | :---: | :---: |
-| *待放入 `docs/images/dashboard.png`* | *待放入 `docs/images/nodes_management.png`* |
+| ![監控儀表板](docs/images/dashboard.png) | ![服務連線狀態](docs/images/status_view.png) |
 
-| 全廠單次巡檢進度儀表 | 節點完整性與 DNS/IP 校驗中心 |
+| 節點與資產管理（快速即時編輯 & 搜尋） | 全廠巡檢／診斷工具 |
 | :---: | :---: |
-| *待放入 `docs/images/full_scan.png`* | *待放入 `docs/images/node_audit.png`* |
-
-</details>
+| ![節點與資產管理](docs/images/nodes_management.png) | ![巡檢與診斷](docs/images/full_scan.png) |
 
 ---
 
