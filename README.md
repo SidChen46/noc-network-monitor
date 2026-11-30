@@ -21,13 +21,20 @@
 
 > *以下為本系統於脫敏測試環境實機運行之畫面截圖（不含任何真實企業內網 IP 或設備資訊）：*
 
-| 監控儀表板 | 服務連線狀態 |
+| 1. 監控儀表板（健康指標 & 圓餅圖） | 2. 節點與資產管理（快速即時編輯 & 篩選） |
 | :---: | :---: |
-| ![監控儀表板](docs/images/dashboard.png) | ![服務連線狀態](docs/images/status_view.png) |
+| ![監控儀表板](docs/images/dashboard.png) | ![節點與資產管理](docs/images/nodes_management.jpg) |
 
-| 節點與資產管理（快速即時編輯 & 搜尋） | 全廠巡檢／診斷工具 |
+| 3. 預約排程巡檢（自動化多時點排程） | 4. 單點診斷與萬用排查（深度體檢終端） |
 | :---: | :---: |
-| ![節點與資產管理](docs/images/nodes_management.png) | ![巡檢與診斷](docs/images/full_scan.png) |
+| ![預約排程巡檢](docs/images/scheduler.png) | ![單點診斷與萬用排查](docs/images/diagnostics.png) |
+
+<details>
+<summary>📸 點擊展開：5. 平台與郵件範本設定（網卡綁定、告警／巡檢 CC 拆分與自訂範本）</summary>
+
+![平台與郵件範本設定](docs/images/settings_templates.jpg)
+
+</details>
 
 ---
 
